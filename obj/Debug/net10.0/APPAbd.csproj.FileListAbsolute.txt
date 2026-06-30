@@ -1,0 +1,15 @@
+C:\Users\GF\APPAbd\bin\Debug\net10.0\APPAbd.exe
+C:\Users\GF\APPAbd\bin\Debug\net10.0\APPAbd.deps.json
+C:\Users\GF\APPAbd\bin\Debug\net10.0\APPAbd.runtimeconfig.json
+C:\Users\GF\APPAbd\bin\Debug\net10.0\APPAbd.dll
+C:\Users\GF\APPAbd\bin\Debug\net10.0\APPAbd.pdb
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.AssemblyInfoInputs.cache
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.AssemblyInfo.cs
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.csproj.CoreCompileInputs.cache
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.sourcelink.json
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.dll
+C:\Users\GF\APPAbd\obj\Debug\net10.0\refint\APPAbd.dll
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.pdb
+C:\Users\GF\APPAbd\obj\Debug\net10.0\APPAbd.genruntimeconfig.cache
+C:\Users\GF\APPAbd\obj\Debug\net10.0\ref\APPAbd.dll
