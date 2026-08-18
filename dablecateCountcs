@@ -1,0 +1,30 @@
+
+
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+
+class dablecateCount
+{
+    static void Main()
+    {
+        int [] values={1,2,3,4,5,6,7,8,9};
+        Dictionary<int,int> dic=new Dictionary<int, int>();
+        foreach( int value in  values){
+            if (dic.ContainsKey(value)){
+                dic[value]++;
+            }
+            else
+            {
+                dic[value]=1;
+            }
+
+              foreach (var num in frequency.OrderBy(v => v.Key))
+            {
+                Console.WriteLine($"{num.Key}  {num.Value} ");
+        }
+        }
+    }
+}
